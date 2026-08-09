@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "2-msmefi3d",
+  "title": "ПРОЕКТ – дизайн-система Акта 2",
+  "version": "0.1.0",
+  "description": "Пакет превращает исходный свод Акта 2 в повторно используемую дизайн-систему Open Design: канонические правила, локальные ассеты и шрифты, CSS-токены, focused previews и работающий UI-kit.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

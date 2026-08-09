@@ -1,0 +1,40 @@
+{
+  "candidateId": "b125ebfe-d2cc-478d-89c1-94acc4c63e15",
+  "projectId": "brand-design-md-c034e5",
+  "runId": "4f231ada-46d8-4018-897f-39e5ed7793e6",
+  "conversationId": "0142f285-f0d5-4275-ba93-bb7ae19de006",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1786315716884
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7316,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4017,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3468,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 24924,
+      "copied": true
+    }
+  ]
+}
