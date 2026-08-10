@@ -1,0 +1,75 @@
+{
+  "candidateId": "5fd953b0-2fb9-4166-9906-221f0c98e4a8",
+  "projectId": "brand-design-md-c034e5",
+  "runId": "e46c618e-6d08-4115-b53e-c8a3de0d2ba9",
+  "conversationId": "0142f285-f0d5-4275-ba93-bb7ae19de006",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md, plugin-source/2-msmefi3d/references/source-4-source-context.md, plugin-source/2-msmefi3d/references/source-3-README.md, plugin-source/2-msmefi3d/references/source-2-SKILL.md, plugin-source/2-msmefi3d/references/source-1-README.md, plugin-source/2-msmefi3d/SKILL.md after a successful run.",
+    "detectedAt": 1786317140852
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7316,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4017,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3468,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 24924,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/2-msmefi3d/references/source-4-source-context.md",
+      "label": "plugin-source/2-msmefi3d/references/source-4-source-context.md",
+      "size": 24924,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/2-msmefi3d/references/source-3-README.md",
+      "label": "plugin-source/2-msmefi3d/references/source-3-README.md",
+      "size": 3468,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/2-msmefi3d/references/source-2-SKILL.md",
+      "label": "plugin-source/2-msmefi3d/references/source-2-SKILL.md",
+      "size": 4017,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/2-msmefi3d/references/source-1-README.md",
+      "label": "plugin-source/2-msmefi3d/references/source-1-README.md",
+      "size": 7316,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/2-msmefi3d/SKILL.md",
+      "label": "plugin-source/2-msmefi3d/SKILL.md",
+      "size": 7411,
+      "copied": true
+    }
+  ]
+}
